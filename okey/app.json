@@ -2,21 +2,42 @@
   "expo": {
     "name": "Okey 101 Hesap",
     "slug": "okey101hesap",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "orientation": "portrait",
     "android": {
       "package": "com.okey101.hesap",
       "permissions": [
         "android.permission.CAMERA",
         "android.permission.RECORD_AUDIO"
-      ]
+      ],
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon-foreground.png",
+        "backgroundImage": "./assets/adaptive-icon-background.png",
+        "monochromeImage": "./assets/adaptive-icon-monochrome.png"
+      }
     },
     "plugins": [
       "react-native-fast-tflite",
       [
-        "expo-image-picker",
+        "expo-camera",
         {
           "cameraPermission": "Istaka fotoğrafı çekmek için kamera izni gerekli."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Galeriden ıstaka fotoğrafı seçmek için erişim gerekli."
+        }
+      ],
+      [
+        "expo-font",
+        {
+          "fonts": [
+            "./assets/Poppins-Regular.ttf",
+            "./assets/Poppins-Medium.ttf",
+            "./assets/Poppins-Bold.ttf"
+          ]
         }
       ]
     ],
@@ -25,6 +46,8 @@
         "projectId": "c2e8d057-746d-4b3e-a21a-f68f8109ea29"
       }
     },
-    "owner": "baykarasis"
+    "owner": "baykarasis",
+    "userInterfaceStyle": "automatic",
+    "icon": "./assets/icon.png"
   }
 }
