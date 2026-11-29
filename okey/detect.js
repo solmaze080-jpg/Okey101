@@ -6,7 +6,7 @@ import { coz } from './decode';
 
 let modelSozu = null;
 export function modeliYukle() {
-  if (!modelSozu) modelSozu = loadTensorflowModel(require('./best.tflite'), []);
+  if (!modelSozu) modelSozu = loadTensorflowModel({ url: 'https://raw.githubusercontent.com/solmaze080-jpg/Okey101/main/okey/best.tflite' }, []);
   return modelSozu;
 }
 
