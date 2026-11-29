@@ -6,11 +6,25 @@
     "orientation": "portrait",
     "android": {
       "package": "com.okey101.hesap",
-      "permissions": ["CAMERA"]
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO"
+      ]
     },
     "plugins": [
       "react-native-fast-tflite",
-      ["expo-image-picker", { "cameraPermission": "Istaka fotoğrafı çekmek için kamera izni gerekli." }]
-    ]
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Istaka fotoğrafı çekmek için kamera izni gerekli."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "c2e8d057-746d-4b3e-a21a-f68f8109ea29"
+      }
+    },
+    "owner": "baykarasis"
   }
 }
